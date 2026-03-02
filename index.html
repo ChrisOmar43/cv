@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christian Omar Silva Torres — CV</title>
+  <meta name="description" content="Ingeniero Mecatrónico con enfoque en desarrollo seguro y ciberseguridad aplicada.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ====== HERO ====== -->
+  <header class="hero">
+    <h1>Christian Omar Silva Torres</h1>
+    <p class="tagline">Ingeniero Mecatrónico · Desarrollo Seguro &amp; Ciberseguridad</p>
+    <div class="contact-row">
+      <a href="mailto:chrisomar08@hotmail.com">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        chrisomar08@hotmail.com
+      </a>
+      <a href="tel:+525614535365">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        56 1453 5365
+      </a>
+      <a href="https://github.com/ChrisOmar43" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        ChrisOmar43
+      </a>
+      <span>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Coacalco, Estado de México
+      </span>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- ====== PERFIL ====== -->
+    <section>
+      <h2 class="section-title">Perfil Profesional</h2>
+      <p class="profile-text">
+        Ingeniero Mecatrónico con experiencia en desarrollo full-stack de sistemas empresariales en producción.
+        He trabajado con metodologías ágiles (Scrum) y Design Thinking para el desarrollo de un ERP,
+        aplicando buenas prácticas de seguridad como autenticación JWT, control de acceso RBAC, mitigaciones
+        de OWASP Top 10 y hardening de infraestructura. Busco profundizar estos conocimientos en un rol
+        de ciberseguridad, con interés en gestión de identidades, protección contra fraude y seguridad empresarial.
+      </p>
+    </section>
+
+    <!-- ====== EXPERIENCIA ====== -->
+    <section>
+      <h2 class="section-title">Experiencia</h2>
+
+      <!-- Stockël -->
+      <div class="exp-card">
+        <div class="exp-header">
+          <span class="exp-role">Desarrollador Full-Stack</span>
+          <span class="exp-date">Actual</span>
+        </div>
+        <p class="exp-company">Stockël — ERP de Gestión de Inventario Empresarial</p>
+        <ul>
+          <li>Desarrollé un ERP full-stack para gestión de compras, ventas e inventario, estandarizando datos y reduciendo tareas manuales para priorizar actividades de alto valor.</li>
+          <li>Lideré el proceso de desarrollo aplicando Design Thinking para el diseño del producto y metodología Scrum para la gestión del proyecto.</li>
+          <li>Apliqué buenas prácticas de seguridad: autenticación JWT con cookies HttpOnly/Secure, hashing bcrypt, y flujos de verificación de email con tokens temporales.</li>
+          <li>Implementé mitigaciones de OWASP Top 10: sanitización contra XSS, queries parametrizadas (Prisma ORM), headers de seguridad (CSP, X-Frame-Options) y reCAPTCHA v3.</li>
+          <li>Configuré sistema de rate limiting por IP y email con backoff exponencial para proteger endpoints de autenticación.</li>
+          <li>Implementé control de acceso basado en roles (RBAC) con validación server-side en cada petición.</li>
+          <li>Desplegué en producción con HTTPS (Let's Encrypt), reverse proxy Nginx, contenedores Docker y CI/CD con GitHub Actions.</li>
+          <li>Integré con bases de datos legacy (MySQL) y desarrollé asistente con LangChain para automatización de flujos de aprobación multi-nivel.</li>
+        </ul>
+        <div class="tags tech-stack">
+          <span class="tag">Next.js</span>
+          <span class="tag">React</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">Prisma</span>
+          <span class="tag">Docker</span>
+          <span class="tag">Nginx</span>
+          <span class="tag">GitHub Actions</span>
+          <span class="tag">JWT</span>
+          <span class="tag">bcrypt</span>
+          <span class="tag">Zod</span>
+          <span class="tag">Let's Encrypt</span>
+        </div>
+      </div>
+
+      <!-- Geek Factory -->
+      <div class="exp-card">
+        <div class="exp-header">
+          <span class="exp-role">Prácticas Profesionales — Desarrollador de Automatización</span>
+          <span class="exp-date">Prácticas</span>
+        </div>
+        <p class="exp-company">Geek Factory — Distribuidora de Electrónica</p>
+        <ul>
+          <li>Desarrollé un sistema automatizado para e-commerce que genera descripciones de productos mediante LangChain, optimizando el catálogo de componentes electrónicos (Arduino, Raspberry Pi, etc.).</li>
+          <li>Automaticé flujos de trabajo reduciendo tiempos de carga de productos y mejorando la consistencia del contenido publicado.</li>
+        </ul>
+        <div class="tags tech-stack">
+          <span class="tag">Python</span>
+          <span class="tag">LangChain</span>
+          <span class="tag">OpenAI API</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== HABILIDADES ====== -->
+    <section>
+      <h2 class="section-title">Habilidades Técnicas</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Seguridad en Desarrollo</h3>
+          <div class="tags">
+            <span class="tag">OWASP Top 10</span>
+            <span class="tag">Autenticación JWT</span>
+            <span class="tag">RBAC</span>
+            <span class="tag">Hashing (bcrypt)</span>
+            <span class="tag">Rate Limiting</span>
+            <span class="tag">Hardening HTTP Headers</span>
+            <span class="tag">SSL/TLS</span>
+            <span class="tag">Validación de Inputs</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Desarrollo</h3>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Next.js</span>
+            <span class="tag">React</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">REST APIs</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Infraestructura</h3>
+          <div class="tags">
+            <span class="tag">Linux</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Nginx</span>
+            <span class="tag">CI/CD</span>
+            <span class="tag">GitHub Actions</span>
+            <span class="tag">Certbot</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Bases de Datos</h3>
+          <div class="tags">
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Prisma ORM</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== EDUCACIÓN ====== -->
+    <section>
+      <h2 class="section-title">Educación</h2>
+      <div class="edu-item">
+        <div>
+          <p class="edu-degree">Ingeniería Mecatrónica</p>
+          <p class="edu-school">Universidad Politécnica del Valle de México</p>
+        </div>
+        <span class="exp-date">Titulado — Dic 2025</span>
+      </div>
+    </section>
+
+    <!-- ====== CURSOS Y CERTIFICACIONES ====== -->
+    <section>
+      <h2 class="section-title">Cursos &amp; Certificaciones</h2>
+
+      <div class="exp-card">
+        <div class="exp-header">
+          <span class="exp-role">Ciberseguridad y Privacidad para Empresas</span>
+          <span class="exp-date">Abr 2025</span>
+        </div>
+        <p class="exp-company">Platzi</p>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-header">
+          <span class="exp-role">English for Cybersecurity</span>
+          <span class="exp-date">Abr 2025</span>
+        </div>
+        <p class="exp-company">Platzi</p>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-header">
+          <span class="exp-role">Databases and SQL for Data Science with Python</span>
+          <span class="exp-date">Sep 2025</span>
+        </div>
+        <p class="exp-company">IBM — Coursera</p>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-header">
+          <span class="exp-role">Administración de Servidores Linux</span>
+          <span class="exp-date">Dic 2022</span>
+        </div>
+        <p class="exp-company">Platzi</p>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-header">
+          <span class="exp-role">Curso Profesional de Git y GitHub</span>
+          <span class="exp-date">Jun 2022</span>
+        </div>
+        <p class="exp-company">Platzi</p>
+      </div>
+
+    </section>
+
+    <!-- ====== IDIOMAS ====== -->
+    <section>
+      <h2 class="section-title">Idiomas</h2>
+      <div class="lang-row">
+        <div class="lang-item">
+          <strong>Español</strong>
+          <span>Nativo</span>
+        </div>
+        <div class="lang-item">
+          <strong>Inglés</strong>
+          <span>B2 — Intermedio Alto</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== INTERESES ====== -->
+    <section>
+      <h2 class="section-title">Áreas de Interés</h2>
+      <div class="tags">
+        <span class="tag">Gestión de Identidades (IAM)</span>
+        <span class="tag">Protección contra Fraude</span>
+        <span class="tag">Seguridad Endpoint</span>
+        <span class="tag">Threat Intelligence</span>
+        <span class="tag">Security Operations</span>
+        <span class="tag">Zero Trust</span>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    Christian Omar Silva Torres &middot; 2025
+  </footer>
+
+</body>
+</html>
